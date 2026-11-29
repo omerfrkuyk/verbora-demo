@@ -5,7 +5,7 @@
 ## Play
 - [Word puzzle](https://omerfrkuyk.github.io/verbora-demo/en/play/): A1 puzzles in five languages
 - [Mini games](https://omerfrkuyk.github.io/verbora-demo/en/games/): memory, quick match, letter rain, find the picture, unscramble
-- [Kids' corner](https://omerfrkuyk.github.io/verbora-demo/en/kids/): picture and sound games for ages 4-8, no data collected
+- [Kids' corner](https://omerfrkuyk.github.io/verbora-demo/en/kids/): a play room and seven picture and sound games for ages 3-9 (Verbora Kids), no data collected
 
 ## A1 word lists
 - [English A1 words, English interface](https://omerfrkuyk.github.io/verbora-demo/en/english/a1/): 174 words with pictures
