@@ -1,0 +1,1 @@
+for(let e of document.querySelectorAll(`[data-tilo-hop]`))e.addEventListener(`pointerdown`,t=>{t.pointerType!==`mouse`&&(e.classList.remove(`tilo-hop`),e.offsetWidth,e.classList.add(`tilo-hop`))}),e.addEventListener(`animationend`,()=>e.classList.remove(`tilo-hop`));
